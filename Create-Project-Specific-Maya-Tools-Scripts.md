@@ -4,12 +4,12 @@ There may be times where you want to add a project-specific script to your Maya 
 3. A JSON file that references your created scripts
 
 Let's start with the .py script. This can be anything you want your custom tool to do when clicked, including, but not limited to, DCCPipe functions. For example, refer to **input_tool.py** below:
-> from pipe.gui import quick_dialogs as qd
+from pipe.gui import quick_dialogs as qd
 
-> def run():
->     input = qd.input("Say hi!")
+def run():
+     input = qd.input("Say hi!")
 
->     qd.info("You said: " + str(input))
+     qd.info("You said: " + str(input))
 
 This script will request user input when clicked, and output the string in a DCCPipe window. Note that the body of the script is within a function. It is essential that your script is within a function, although you can name it whatever you want.
 

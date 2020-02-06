@@ -7,9 +7,10 @@ Let's start with the .py script. This can be anything you want your custom tool 
 from pipe.gui import quick_dialogs as qd
 
 def run():
-     input = qd.input("Say hi!")
+    input = qd.input("Say hi!")
 
-     qd.info("You said: " + str(input))
+    qd.info("You said: " + str(input))
+
 
 This script will request user input when clicked, and output the string in a DCCPipe window. Note that the body of the script is within a function. It is essential that your script is within a function, although you can name it whatever you want.
 

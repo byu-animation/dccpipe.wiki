@@ -19,17 +19,19 @@ Next, you'll need an icon. Below is a sample icon called **test.png** that I am 
 ![](https://github.com/byu-animation/dccpipe/blob/master/pipe/tools/_resources/2.png)
 
 Finally, you'll need the JSON file so that DCCPipe knows you've added tools and loads those tools for you. Create a file called **maya_scripts.json**. Copy and paste the JSON below into your file:
-> {
->   "scripts": [
->     {
->       "name":"customTool",
->       "description":"This is what my custom tool does",
->       "icon":"test.png",
->       "label":"cust",
->       "function":"input_tool.run()"
->     }
->   ]
-> }
+```
+{
+  "scripts": [
+    {
+      "name":"customTool",
+      "description":"This is what my custom tool does",
+      "icon":"test.png",
+      "label":"cust",
+      "function":"input_tool.run()"
+    }
+  ]
+}
+```
 
 Refer to the following guide for changing the second column of the JSON file:
 * name: The name of your tool
@@ -39,23 +41,24 @@ Refer to the following guide for changing the second column of the JSON file:
 * function: The name of your python script and main function. e.g.: name_of_script_file.main_function()
 
 If you want to add additional tools, follow the example below:
->   "scripts": [
->     {
->       "name":"customTool",
->       "description":"This is what my custom tool does",
->       "icon":"test.png",
->       "label":"cust",
->       "function":"input_tool.run()"
->     },
->     {
->       "name":"customTool2",
->       "description":"This is what my custom tool 2 does",
->       "icon":"test2.png",
->       "label":"cust2",
->       "function":"input_tool2.run()"
->     }
->   ]
-
+```
+   "scripts": [
+     {
+       "name":"customTool",
+       "description":"This is what my custom tool does",
+       "icon":"test.png",
+       "label":"cust",
+       "function":"input_tool.run()"
+     },
+     {
+       "name":"customTool2",
+       "description":"This is what my custom tool 2 does",
+       "icon":"test2.png",
+       "label":"cust2",
+       "function":"input_tool2.run()"
+     }
+   ]
+```
 
 Now that you have your script, icon and JSON file, place all three in the tools directory of your production folder:
 **dccpipe/production/tools/**
